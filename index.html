@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Zip Code Distance Calculator-ish</title>
+        <script src="https://unpkg.com/papaparse@5.5.3/papaparse.min.js"></script>
+        <script src="index.js"></script>
+    </head>
+
+    <body>
+        <p>Calculate distances between zip codes by using population-based centroids.
+            Dataset from <a href="https://catalog.data.gov/dataset/zip-code-population-weighted-centroids">USHUD.</a></p>
+
+        <label for="origin-zip">Origin Zip</label>
+        <input id="origin-zip" type="text">
+        <br />
+        <label for="dest-zip">Destination Zip</label>
+        <input id="dest-zip" type="text">
+
+        <br />
+        <p>
+            <span id="origin-text">none</span>
+            ->
+            <span id="dest-text">none</span>
+        </p>
+        <a id="maps-link" href="">None</a>
+    </body>
+</html>
